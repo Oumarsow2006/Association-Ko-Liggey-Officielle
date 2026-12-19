@@ -43,6 +43,17 @@ Les valeurs sont dans `.env.local`, jamais dans le code ni dans Git.
 
 Sans les clés Supabase, les pages publiques affichent l’état « Les informations ne sont pas disponibles pour le moment », sans erreur, et `/connexion` ne peut pas fonctionner.
 
+## Déploiement automatique sur Vercel
+
+Le workflow `.github/workflows/vercel-production.yml` déploie en production à chaque push sur `main`, via Vercel CLI et sans intégration GitHub native de Vercel.
+
+1. Depuis le dossier du projet, exécuter `npx vercel login`, puis `npx vercel link`. Créer ou sélectionner le projet Vercel qui hébergera le site.
+2. Dans Vercel, renseigner les variables d’environnement de production listées ci-dessus.
+3. Créer un jeton Vercel limité à ce projet. Copier `orgId` et `projectId` depuis `.vercel/project.json`, puis ajouter ces trois secrets dans GitHub, sous *Settings → Secrets and variables → Actions* : `VERCEL_TOKEN`, `VERCEL_ORG_ID` et `VERCEL_PROJECT_ID`.
+4. Committer et pousser le workflow sur `main`. Vérifier le résultat dans l’onglet *Actions* du dépôt.
+
+Ne pas committer le jeton Vercel ni le dossier `.vercel/`. Ne pas connecter également ce projet à l’intégration Git Vercel : cela pourrait déclencher un second déploiement à chaque push.
+
 ## Fuseau horaire des formations
 
 Les dates de début et les dates limites d’inscription sont des jours, comparés au jour courant **dans le fuseau du site**.

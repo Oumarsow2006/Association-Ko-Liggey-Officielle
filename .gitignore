@@ -1,6 +1,7 @@
 # dépendances et builds
 node_modules/
 .next/
+.vercel/
 out/
 coverage/
 
@@ -23,3 +24,6 @@ supabase/.branches/
 *.log
 *.tsbuildinfo
 .impeccable/
+
+.vercel
+.env*
