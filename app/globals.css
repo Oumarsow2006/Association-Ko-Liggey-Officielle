@@ -1,0 +1,2001 @@
+/* Polices auto-hébergées (impeccable font-fetch), servies depuis public/fonts. Fichiers variables : un par sous-ensemble. */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('/fonts/archivo-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('/fonts/archivo-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Bodoni Moda';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('/fonts/bodoni-moda-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Bodoni Moda';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('/fonts/bodoni-moda-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Bleu-vert du logo : anneaux, pastilles, grandes surfaces. */
+  --color-brand: #0097b2;
+  /* Bandeaux de titre et bandeau d'accueil : texte blanc au-dessus de 7:1. */
+  --color-deep: #005a66;
+  --color-deeper: #00434c;
+  /* Boutons et liens : 5,79:1 sur blanc. */
+  --color-brand-dark: #00707f;
+  --color-ink: #12262b;
+  --color-ink-soft: #3f5a60;
+  /* Papier chaud : la chaleur du site vient de ce fond, les champs restent blancs. */
+  --color-paper: #f6f2e9;
+  --color-sand: #ece4d2;
+  --color-tint: #dcf0f3;
+  --color-white: #ffffff;
+  --color-line: #d7cfbd;
+  /* Bordures de champ : 5:1 sur blanc, au-dessus du seuil de 3:1 pour les composants. */
+  --color-field: #5c7377;
+  /* Hors palette validée : rouge foncé pour les erreurs (8:1 sur blanc). À valider avec le bureau. */
+  --color-error: #9b1c1c;
+  --color-error-tint: #fbeeee;
+  /* Anneaux concentriques, comme l'emblème du logo. */
+  --ring-clair: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' fill='none' stroke='%23ffffff' stroke-opacity='0.2' stroke-width='1.5'%3E%3Ccircle cx='200' cy='200' r='40'/%3E%3Ccircle cx='200' cy='200' r='80'/%3E%3Ccircle cx='200' cy='200' r='120'/%3E%3Ccircle cx='200' cy='200' r='160'/%3E%3Ccircle cx='200' cy='200' r='199'/%3E%3C/svg%3E");
+  --ring-teal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' fill='none' stroke='%2300707f' stroke-opacity='0.22' stroke-width='1.5'%3E%3Ccircle cx='200' cy='200' r='40'/%3E%3Ccircle cx='200' cy='200' r='80'/%3E%3Ccircle cx='200' cy='200' r='120'/%3E%3Ccircle cx='200' cy='200' r='160'/%3E%3Ccircle cx='200' cy='200' r='199'/%3E%3C/svg%3E");
+  /* Titres : serif à fort contraste, comme les lettres « KO LIGGEY » du logo. */
+  --font-display: 'Bodoni Moda', 'Bodoni 72', Didot, 'Times New Roman', serif;
+  --font-body: 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, 'Courier New', monospace;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --largeur: 64rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-color: var(--color-brand-dark) var(--color-paper);
+  /* L’en-tête fixe ne doit pas masquer la cible d’un lien d’évitement ou d’une ancre : il fait environ 85 px, sur une
+     seule ligne, sur téléphone comme sur ordinateur. */
+  scroll-padding-top: 6rem;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--color-ink);
+  background: var(--color-paper);
+}
+
+/* Le contenu prend la place libre : le pied de page reste en bas sur les pages courtes. */
+main {
+  flex: 1 0 auto;
+}
+
+/* Quand la bande sable termine la page, elle prend la place libre : pas de bande de papier avant le pied de page. */
+main:has(> .bande-sable:last-child) {
+  display: flex;
+  flex-direction: column;
+}
+
+main > .bande-sable:last-child {
+  flex-grow: 1;
+}
+
+::selection {
+  background: var(--color-deep);
+  color: var(--color-white);
+}
+
+a {
+  color: var(--color-brand-dark);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-dark);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+}
+
+h3 {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--color-white);
+  color: var(--color-ink);
+  border: 2px solid var(--color-ink);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* En-tête : même colonne que le contenu (64rem centrés), marge minimale sur petit écran. Il reste en haut pendant le
+   défilement, sans changer d’apparence. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding-block: 1rem;
+  padding-inline: max(var(--gutter), calc((100% - var(--largeur)) / 2));
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 3.25rem;
+  height: 3.25rem;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-ink);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover {
+  border-bottom-color: var(--color-brand-dark);
+}
+
+/* Le dernier lien, « Adhérer », est l'action principale de l'en-tête. */
+.site-nav li:last-child a {
+  padding-inline: 1.125rem;
+  color: var(--color-white);
+  background: var(--color-deep);
+  border-radius: 4px;
+  border-bottom: 0;
+}
+
+.site-nav li:last-child a:hover {
+  color: var(--color-white);
+  background: var(--color-deeper);
+}
+
+/* Menu mobile : sous 64 rem (1024 px), la barre de liens devient un bouton, et les liens s’ouvrent dans un panneau plein
+   écran. Au-delà, l’en-tête et la barre de liens restent identiques. */
+.menu-mobile-bouton,
+.menu-mobile {
+  display: none;
+}
+
+.brand-texte {
+  display: contents;
+}
+
+.brand-slogan {
+  display: none;
+}
+
+@media (max-width: 63.99rem) {
+  .site-header {
+    flex-wrap: nowrap;
+    gap: 1rem;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .brand-texte {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .brand-slogan {
+    display: block;
+    color: var(--color-ink-soft);
+    font-family: var(--font-body);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  .menu-mobile-bouton {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding-inline: 0.875rem;
+    border: 1px solid var(--color-ink);
+    border-radius: 4px;
+    background: var(--color-white);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .menu-mobile-bouton[aria-expanded='true'] {
+    background: var(--color-sand);
+  }
+
+  .menu-mobile {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem var(--gutter) 2rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  .menu-mobile-haut {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .menu-mobile-marque {
+    font-family: var(--font-display);
+    font-size: 1.625rem;
+    font-weight: 500;
+  }
+
+  .menu-mobile-fermer {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding-inline: 0.875rem;
+    border: 1px solid var(--color-ink);
+    border-radius: 4px;
+    background: var(--color-white);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .menu-mobile-liste {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--color-line);
+  }
+
+  .menu-mobile-liste li {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .menu-mobile-liste a {
+    display: flex;
+    align-items: center;
+    min-height: 64px;
+    color: var(--color-ink);
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .menu-mobile-liste a:hover {
+    color: var(--color-brand-dark);
+  }
+
+  .menu-mobile-adherer {
+    width: 100%;
+    min-height: 60px;
+    margin-top: auto;
+    justify-content: center;
+    font-size: 1.125rem;
+  }
+}
+
+/* Bandeau d'accueil : fond bleu profond, anneaux de l'emblème rognés par le bord, logo qui déborde sur le papier. */
+.hero {
+  position: relative;
+  padding-top: clamp(3.5rem, 8vw, 6.5rem);
+  background: var(--color-deep);
+  color: var(--color-white);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--ring-clair) right -14rem bottom -16rem / 52rem auto no-repeat;
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  width: min(100% - 2 * var(--gutter), var(--largeur));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+  align-items: end;
+  gap: clamp(2rem, 6vw, 5rem);
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.hero h1 {
+  margin: 0;
+  color: var(--color-white);
+  font-size: clamp(3rem, 8.5vw, 6rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  animation: apparition 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-accroche {
+  max-width: 34rem;
+  margin: 1.5rem 0 0;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+/* Boutons du bandeau bleu : clairs, pour rester lisibles sur le fond profond. */
+.hero .button {
+  color: var(--color-deep);
+  background: var(--color-white);
+  border-color: var(--color-white);
+}
+
+.hero .button:hover:not(:disabled) {
+  color: var(--color-deeper);
+  background: var(--color-tint);
+  border-color: var(--color-tint);
+}
+
+.hero .button-secondary {
+  color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.hero .button-secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Photo de l’association : la moitié basse déborde sur le papier, comme le logo le faisait. */
+.hero-photo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+  transform: translateY(calc(50% + clamp(3rem, 6vw, 5rem)));
+  animation: fondu 0.8s ease-out both;
+}
+
+/* Titre de chaque page : panneau bleu profond, anneaux dans le coin. */
+.container > h1:first-of-type {
+  margin: 0 0 2.5rem;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  color: var(--color-white);
+  background: var(--color-deep) var(--ring-clair) right -9rem top -9rem / 22rem auto no-repeat;
+  font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  overflow-wrap: anywhere;
+}
+
+/* Notifications de page : elles précèdent un titre ou un formulaire, il faut un vrai espace après. */
+.container > .form-status,
+.container > .form-alert {
+  margin-bottom: 2.5rem;
+}
+
+.container > h2 {
+  margin-top: 4rem;
+}
+
+/* Espace du bureau : titre sur fond clair, pour un outil plutôt qu'une vitrine. */
+.container:has(> .bureau-nav) > h1:first-of-type {
+  color: var(--color-deep);
+  background: var(--color-tint) var(--ring-teal) right -9rem top -9rem / 22rem auto no-repeat;
+}
+
+/* Première phrase de présentation : plus grande que le texte courant. */
+.container > h1 + p {
+  max-width: 40rem;
+  margin-top: 0;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+.container {
+  width: min(100% - 2 * var(--gutter), var(--largeur));
+  margin-inline: auto;
+  padding-block: 4rem 5rem;
+}
+
+/* Le logo déborde de 9 rem sur le papier : le contenu suivant commence plus bas. */
+.hero + .container {
+  padding-top: 12rem;
+}
+
+/* Chaque grande partie d’une page commence par un filet fin : on lit la page comme un bulletin, par rubriques. */
+.container section + section,
+.container > .form + section {
+  margin-top: 5.5rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.container section > p {
+  max-width: 44rem;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+/* Texte de présentation : sur téléphone, un peu plus petit, pour des lignes plus faciles à suivre. */
+@media (max-width: 40rem) {
+  .container .texte-presentation {
+    font-size: 1.125rem;
+  }
+}
+
+/* États vides et confirmations : un panneau sable, marqué d'un anneau. */
+.empty-state {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-sand);
+  color: var(--color-ink-soft);
+}
+
+.empty-state::before {
+  content: '';
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.3rem;
+  border: 2px solid var(--color-brand-dark);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 4px var(--color-sand), inset 0 0 0 99px var(--color-brand-dark);
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+/* Listes : des lignes à anneau, séparées par des filets. */
+.liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-line);
+}
+
+.liste li {
+  position: relative;
+  padding: 1.5rem 0 1.5rem 2.75rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.liste li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1.75rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--color-brand-dark);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 4px var(--color-paper), inset 0 0 0 99px var(--color-brand-dark);
+}
+
+.liste a {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.2;
+  color: var(--color-ink);
+  text-decoration-thickness: 1px;
+}
+
+.liste a:hover {
+  color: var(--color-brand-dark);
+}
+
+/* Action dans une liste du bureau (Modifier) : bouton de texte, pas un titre serif. */
+.liste .actions a {
+  font-family: var(--font-body);
+  font-size: inherit;
+  text-decoration: none;
+}
+
+/* Les adresses courriel ne sont pas des titres : texte courant, pas la police serif. */
+.liste a[href^='mailto:'] {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.liste h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.liste p {
+  margin: 0.5rem 0 0;
+  color: var(--color-ink-soft);
+}
+
+/* Dates et chiffres : une seule police à chasse fixe, en couleur secondaire. */
+.liste span {
+  display: block;
+  margin-top: 0.375rem;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--color-ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.texte {
+  max-width: 68ch;
+  white-space: pre-line;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.75rem 2rem;
+  margin: 0 0 2.5rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.details dt {
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+.details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Tableau de bord du bureau : chaque chiffre est une case, le nombre est en serif. */
+.details--chiffres {
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1rem;
+  padding: 0;
+  border: 0;
+}
+
+.details--chiffres > div {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+}
+
+.details--chiffres dd {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 1;
+  color: var(--color-deep);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Formulaires : panneau blanc sur le papier, champs chauds. */
+.form {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 40rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+}
+
+.form > .button {
+  justify-self: start;
+}
+
+.field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field input:not([type='checkbox']),
+.field select,
+.field textarea,
+.option-ligne input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  border: 1px solid var(--color-field);
+  border-radius: 4px;
+  caret-color: var(--color-brand-dark);
+}
+
+.field textarea {
+  min-height: 8rem;
+}
+
+.field input[readonly] {
+  background: var(--color-tint);
+}
+
+/* Erreur : même épaisseur qu'un champ normal (une bordure plus épaisse décalerait la mise en page). */
+.field input[aria-invalid='true'],
+.field select[aria-invalid='true'],
+.field textarea[aria-invalid='true'] {
+  border-color: var(--color-error);
+  box-shadow: inset 0 0 0 1px var(--color-error);
+}
+
+.checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  font-weight: 500;
+}
+
+.checkbox input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.2rem;
+  accent-color: var(--color-brand-dark);
+}
+
+.field-error {
+  margin: 0;
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+.form-alert {
+  margin: 0;
+  padding: 0.9rem 1.1rem;
+  background: var(--color-error-tint);
+  border: 1px solid var(--color-error);
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+/* Confirmation réussie : texte normal, pas la couleur d'erreur. */
+.form-status {
+  margin: 0;
+  padding: 0.9rem 1.1rem;
+  background: var(--color-tint);
+  border: 1px solid var(--color-brand-dark);
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
+/* Liens et boutons : bloc en ligne flexible, pour que la hauteur minimale tienne même quand le libellé passe à la ligne. */
+.button,
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  min-height: 52px;
+  padding: 0.75rem 1.6rem;
+  font: inherit;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s,
+    color 0.15s;
+}
+
+.button {
+  color: var(--color-white);
+  background: var(--color-deep);
+  border: 1px solid var(--color-deep);
+}
+
+.button:hover:not(:disabled) {
+  background: var(--color-deeper);
+  border-color: var(--color-deeper);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.button-secondary {
+  color: var(--color-ink);
+  background: transparent;
+  border: 1.5px solid var(--color-ink);
+}
+
+.button-secondary:hover {
+  background: var(--color-sand);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.actions form {
+  margin: 0;
+}
+
+.bureau-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 2.5rem;
+  padding: 0.25rem 0.25rem 0.25rem 1.25rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+}
+
+.bureau-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bureau-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-ink);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.bureau-nav a:hover {
+  border-bottom-color: var(--color-brand-dark);
+}
+
+/* Sortie de session : déconnexion de l’appareil (bouton) et de tous les appareils (lien discret, avec confirmation). */
+.bureau-session {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+}
+
+.bureau-session form {
+  margin: 0;
+}
+
+.bureau-nav .bouton-texte {
+  min-height: 44px;
+  padding: 0 0.5rem;
+  background: none;
+  border: 0;
+  color: var(--color-ink-soft);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.bureau-nav .bouton-texte:hover {
+  color: var(--color-ink);
+}
+
+/* Connexion au bureau : colonne étroite, titre sur fond clair comme les outils du bureau, logo au-dessus. */
+.container.connexion {
+  width: min(100% - 2 * var(--gutter), 34rem);
+  padding-block: 3rem 4rem;
+}
+
+.connexion > h1:first-of-type {
+  color: var(--color-deep);
+  background: var(--color-tint) var(--ring-teal) right -9rem top -9rem / 22rem auto no-repeat;
+}
+
+.connexion > .form-alert,
+.connexion > .form-status {
+  margin-bottom: 1.5rem;
+}
+
+.connexion-form {
+  max-width: none;
+}
+
+.champ-ligne {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 36rem;
+  margin: 0;
+  padding: 1rem 1.125rem;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+}
+
+.champ-ligne legend {
+  padding: 0 0.25rem;
+  font-weight: 600;
+}
+
+.editeur-champs {
+  display: grid;
+  gap: 1rem;
+  max-width: 36rem;
+}
+
+.champ-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.champ-titre-options {
+  margin: 0;
+  font-weight: 500;
+}
+
+.options-liste {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.option-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.option-ligne label {
+  flex: 0 0 100%;
+  font-weight: 600;
+}
+
+.option-ligne input {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.option-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.field-aide,
+.field-note {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-size: 0.9375rem;
+}
+
+/* Cases à cocher d’un formulaire public : un groupe sans cadre, légende en gras comme les autres libellés. */
+.champ-multi {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.champ-multi legend {
+  padding: 0;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.options-cases {
+  display: grid;
+  gap: 0.25rem;
+}
+
+/* Suite d’une rubrique : un lien vers la liste complète, sous les cartes ou les lignes d’agenda. */
+.voir-tout {
+  margin: 2.5rem 0 0;
+}
+
+/* Pied de page : encre, liens blancs. Quatre zones : marque, pages, contact, réseaux. Une colonne sur téléphone, deux
+   sur tablette, trois sur ordinateur, où le contact est la zone la plus large. */
+.site-footer {
+  padding-block: 3.5rem 2.5rem;
+  padding-inline: max(var(--gutter), calc((100% - var(--largeur)) / 2));
+  background: var(--color-ink);
+  color: var(--color-white);
+  line-height: 1.6;
+}
+
+.pied-grille {
+  display: grid;
+  gap: 2.75rem;
+  padding-bottom: 2.75rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.16);
+}
+
+.pied-marque {
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+  max-width: 40rem;
+}
+
+.pied-logo {
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+.pied-nom {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.pied-slogan {
+  margin: 0;
+  color: var(--color-tint);
+  font-weight: 600;
+}
+
+.pied-presentation {
+  margin: 0.5rem 0 0;
+  color: var(--color-tint);
+}
+
+.site-footer h2 {
+  margin: 0 0 0.875rem;
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+.site-footer .pied-liste {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Contact : sans cadre ni fond, aussi haut que son contenu. Chaque information tient sur une ligne « libellé : valeur » ;
+   une adresse longue passe à la ligne naturellement. */
+.pied-contact {
+  align-self: start;
+}
+
+.pied-coordonnees {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.pied-coordonnees > div {
+  min-width: 0;
+}
+
+.pied-coordonnees dt {
+  display: inline;
+  color: var(--color-tint);
+  font-weight: 600;
+}
+
+/* La valeur suit son libellé sur la même ligne, et passe seule à la ligne si elle est trop longue. */
+.pied-coordonnees dd {
+  display: inline;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+/* Le courriel et le téléphone restent entiers. Une zone de clic plus haute est donnée par un remplissage en ligne, qui
+   n’ajoute pas d’espace entre les lignes. */
+.site-footer .pied-coordonnees a {
+  display: inline;
+  min-height: 0;
+  padding-block: 0.8125rem;
+  white-space: nowrap;
+}
+
+/* Réseaux sociaux : liens soulignés, pour qu’ils se repèrent d’un coup d’œil. */
+.pied-reseaux a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.pied-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 2rem;
+  padding-top: 1.5rem;
+}
+
+/* Tablette : marque sur toute la largeur, pages et contact côte à côte, réseaux en dessous. */
+@media (min-width: 40rem) {
+  .pied-grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      'marque marque'
+      'pages contact'
+      'reseaux reseaux';
+  }
+
+  .pied-marque {
+    grid-area: marque;
+  }
+
+  .pied-pages {
+    grid-area: pages;
+  }
+
+  .pied-contact {
+    grid-area: contact;
+  }
+
+  .pied-reseaux {
+    grid-area: reseaux;
+  }
+}
+
+/* Ordinateur : la marque en haut, puis pages, contact (le plus large) et réseaux sur une même ligne. */
+@media (min-width: 64rem) {
+  .pied-grille {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-areas:
+      'marque marque marque'
+      'pages contact reseaux';
+    gap: 3rem;
+  }
+}
+
+/* Aperçu de photo : cadre à proportion fixe, l'image le remplit sans déformation. */
+.apercu {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--color-sand);
+  border-radius: 4px;
+}
+
+/* Photo d’accueil : même format que le bandeau de l’accueil (3 sur 2), pour que l’aperçu ressemble au site. */
+.apercu--accueil {
+  aspect-ratio: 3 / 2;
+}
+
+.apercu img {
+  object-fit: cover;
+}
+
+/* Actualités et réalisations : cartes visuelles, une par publication. Chaque carte est un seul lien vers sa publication.
+   Avec une photo (la première), le texte se lit sur un voile sombre ; sans photo, la carte garde un fond graphique aux
+   couleurs de l’association (anneaux de l’emblème), sans image inventée. */
+.cartes-actu {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.carte-actu {
+  min-width: 0;
+}
+
+.carte-actu__lien {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  height: 100%;
+  min-height: 20rem;
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--color-deep) var(--ring-clair) right -9rem bottom -9rem / 26rem auto no-repeat;
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.carte-actu__lien--photo {
+  background: var(--color-deeper);
+}
+
+.carte-actu__image {
+  z-index: 0;
+  object-fit: cover;
+}
+
+/* Voile sombre sur la photo : le texte blanc se lit du haut (catégorie, date) comme du bas (titre, extrait). */
+.carte-actu__voile {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to bottom, rgba(0, 67, 76, 0.6), rgba(0, 67, 76, 0.25) 40%, rgba(0, 67, 76, 0.92));
+}
+
+.carte-actu__haut,
+.carte-actu__bas {
+  position: relative;
+  z-index: 2;
+}
+
+.carte-actu__haut {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.875rem;
+}
+
+.carte-actu__bas {
+  display: grid;
+  gap: 0.6rem;
+  align-content: end;
+}
+
+.carte-actu__titre {
+  margin: 0;
+  color: inherit;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.carte-actu__extrait {
+  max-width: 56ch;
+  color: var(--color-tint);
+}
+
+/* « Découvrir » : un mot souligné, qui se lit comme un lien. La carte entière reste l’unique lien. */
+.carte-actu__decouvrir {
+  justify-self: start;
+  margin-top: 0.4rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 1.5px solid currentColor;
+  font-weight: 600;
+}
+
+.carte-actu__lien:hover .carte-actu__titre {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.carte-actu__lien:focus-visible {
+  outline: 3px solid var(--color-white);
+  outline-offset: 4px;
+}
+
+/* Sur fond sombre, catégorie et date passent en teinte claire. */
+.carte-actu .actualite__categorie {
+  color: var(--color-tint);
+}
+
+.carte-actu .actualite__categorie::before {
+  background: var(--color-white);
+}
+
+.carte-actu .actualite__date {
+  color: var(--color-tint);
+}
+
+/* Tablette : deux cartes par rang ; la carte en vedette (accueil) prend toute la largeur.
+   Ordinateur : trois cartes par rang, plus hautes. */
+@media (min-width: 40rem) {
+  .cartes-actu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .carte-actu--vedette {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 60rem) {
+  .cartes-actu {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .carte-actu__lien {
+    min-height: 24rem;
+  }
+
+  .carte-actu--vedette {
+    grid-column: auto;
+  }
+}
+
+/* Catégorie et date d’actualité sur une même ligne, en petit : la date renseigne sans faire concurrence au titre.
+   Ces classes servent aussi sur la page de détail. */
+.actualite__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.875rem;
+  margin: 0;
+}
+
+/* Catégorie : un point de la couleur du logo devant le nom, pour la repérer sans badge. */
+.actualite__categorie {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-brand-dark);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.actualite__categorie::before {
+  content: '';
+  width: 0.4375rem;
+  height: 0.4375rem;
+  border-radius: 50%;
+  background: var(--color-brand);
+}
+
+.actualite__date {
+  color: var(--color-ink-soft);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Publication : la ligne « catégorie · date » sous le titre, puis la photo de couverture (la première) et la galerie
+   des autres photos. Une légende est visible sous chaque photo, seulement quand le bureau en a mis une. */
+.container > .actualite__meta {
+  max-width: none;
+  margin: 0 0 2.5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.couverture {
+  margin: 0 0 2.5rem;
+}
+
+.couverture .apercu {
+  aspect-ratio: 4 / 3;
+}
+
+@media (min-width: 40rem) {
+  .couverture .apercu {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+.couverture figcaption,
+.galerie figcaption {
+  margin-top: 0.625rem;
+  color: var(--color-ink-soft);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+/* Galerie publique d'une publication. */
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1.5rem 1rem;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.galerie figure {
+  margin: 0;
+}
+
+/* Lien vers la vidéo sur un réseau social : un bouton sous le texte, ouvert dans un nouvel onglet. */
+.video-annonce {
+  margin: 2rem 0 0;
+}
+
+/* Formations : agenda. La date est une tuile aux anneaux ; le lieu, le tarif, les places et l'inscription suivent. */
+.agenda {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--color-deep);
+}
+
+/* Une ligne : la date à gauche, le titre et les faits au milieu, l’inscription dessous (téléphone) ou à droite. */
+.agenda__ligne {
+  display: grid;
+  grid-template-columns: minmax(0, 4.75rem) minmax(0, 1fr);
+  grid-template-areas:
+    'date corps'
+    'date action';
+  gap: 1.25rem 1rem;
+  align-items: start;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+/* Placement par zones : seulement dans une ligne d'agenda. Sur la fiche, la grille n'a pas de zones, et ces règles y
+   créeraient une colonne en trop qui écrase les faits. */
+.agenda__ligne > .agenda__date {
+  grid-area: date;
+}
+
+.agenda__ligne > .agenda__corps {
+  grid-area: corps;
+  min-width: 0;
+}
+
+.agenda--compact .agenda__ligne {
+  padding: 1.5rem 0;
+}
+
+.agenda__date {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.1rem;
+  aspect-ratio: 1;
+  margin: 0;
+  padding: 0.5rem 0.375rem;
+  background: var(--color-tint) var(--ring-teal) right -4rem bottom -4rem / 10rem auto no-repeat;
+  border-radius: 4px;
+  color: var(--color-deep);
+  text-align: center;
+}
+
+.agenda__jour {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.agenda__mois {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.agenda__annee {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sans date de début, la tuile le dit en mots, en blanc sur le sable : aucune date n'est inventée. */
+.agenda__date--a-preciser {
+  background: var(--color-white);
+  color: var(--color-ink-soft);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.agenda__titre {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.agenda__titre a {
+  color: var(--color-ink);
+  text-decoration-thickness: 1px;
+}
+
+.agenda__titre a:hover {
+  color: var(--color-brand-dark);
+}
+
+.agenda__resume {
+  margin: 0.5rem 0 0;
+  color: var(--color-ink-soft);
+}
+
+/* Libellés dans une colonne de largeur fixe : les valeurs s'alignent d'une formation à l'autre. */
+.agenda__faits {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  margin: 1.25rem 0 0;
+}
+
+.agenda__faits dt {
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+.agenda__faits dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.agenda__ligne > .agenda__action {
+  grid-area: action;
+}
+
+.agenda__action {
+  margin: 0;
+}
+
+.agenda__ferme {
+  color: var(--color-ink-soft);
+  font-weight: 500;
+}
+
+/* Agenda sur fond sable, pleine largeur : il se distingue des actualités, posées sur le papier. La barre de
+   navigation n'est pas concernée. */
+.bande-sable {
+  background: var(--color-sand);
+}
+
+.bande-sable .empty-state {
+  background: var(--color-paper);
+}
+
+.bande-sable .button-secondary:hover {
+  background: var(--color-paper);
+}
+
+/* Titre seul en haut de page : la bande suivante commence tout de suite après le panneau. */
+.container.container--titre {
+  padding-bottom: 0;
+}
+
+/* Fiche d'une formation : même tuile de date que l'agenda, les faits dessous sur téléphone, à côté sur ordinateur. */
+.fiche {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin: 0 0 2.5rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.fiche .agenda__date {
+  justify-self: start;
+  width: 5rem;
+}
+
+.fiche .agenda__faits {
+  margin: 0;
+}
+
+@media (min-width: 40rem) {
+  .agenda__ligne {
+    grid-template-columns: minmax(0, 5.75rem) minmax(0, 1fr) max-content;
+    grid-template-areas: 'date corps action';
+    gap: 2rem;
+  }
+
+  .fiche {
+    grid-template-columns: minmax(0, 5.75rem) minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .fiche .agenda__date {
+    justify-self: stretch;
+    width: auto;
+  }
+
+  .agenda__faits {
+    grid-template-columns: 7rem minmax(0, 1fr);
+    gap: 0.5rem 1.5rem;
+  }
+}
+
+/* Bureau : photos déjà publiées sur la publication. */
+.photos-liste {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.photo-carte {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 40rem;
+  padding: 1rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+}
+
+.photo-carte .apercu {
+  max-width: 22rem;
+}
+
+.photo-carte form {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+/* Bureau : photos choisies, avant envoi. Une ligne par photo : aperçu, texte alternatif, retrait. */
+.choix-photos {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.choix-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+}
+
+.choix-photo .actions {
+  grid-column: 2;
+}
+
+.choix-photo .nom-fichier {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: var(--color-ink-soft);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 40rem) {
+  .choix-photo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .choix-photo .actions {
+    grid-column: auto;
+  }
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-white);
+}
+
+.site-footer a:hover {
+  color: var(--color-tint);
+}
+
+/* Sur fond encre, l'anneau de focus bleu-vert ne ferait que 2,7:1 : il devient blanc (15,7:1). */
+.site-footer a:focus-visible {
+  outline-color: var(--color-white);
+}
+
+/* Un seul mouvement, à l'arrivée sur l'accueil. */
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 40rem) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.75rem, 13vw, 4rem);
+  }
+
+  .hero-photo {
+    transform: none;
+  }
+
+  .hero + .container,
+  .container {
+    padding-block: 2.75rem 4rem;
+  }
+
+  .hero + .container {
+    padding-top: 3.5rem;
+  }
+
+  .container > h1:first-of-type {
+    font-size: clamp(2.25rem, 10vw, 2.75rem);
+  }
+
+  .liste a {
+    font-size: 1.5rem;
+  }
+
+  .liste li {
+    padding-left: 2.25rem;
+  }
+
+  .liste li::before {
+    top: 1.7rem;
+  }
+
+  .details--chiffres dd {
+    font-size: 2.75rem;
+  }
+
+  /* Sur petit écran, libellé au-dessus de sa valeur : la valeur garde toute la largeur. */
+  .details:not(.details--chiffres) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+  }
+
+  .details:not(.details--chiffres) dt {
+    margin-top: 0.75rem;
+  }
+
+  .details:not(.details--chiffres) dt:first-child {
+    margin-top: 0;
+  }
+
+  .site-nav ul {
+    gap: 0.25rem 1rem;
+  }
+
+  .site-nav a {
+    font-size: 1rem;
+  }
+
+  .form > .button {
+    width: 100%;
+    justify-self: stretch;
+  }
+
+  .agenda__action .button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero h1,
+  .hero-photo {
+    animation: none;
+  }
+
+  .button,
+  .button-secondary {
+    transition: none;
+  }
+}
+
+/* Accueil : accès directs aux rubriques, juste après le bandeau. Chaque carte est un seul lien. */
+.acces-rapide {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.acces-rapide a {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 1.5rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-top: 3px solid var(--color-deep);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+
+.acces-rapide a:hover {
+  background: var(--color-tint);
+}
+
+.acces-rapide__titre {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--color-deep);
+}
+
+.acces-rapide__texte {
+  color: var(--color-ink-soft);
+  line-height: 1.5;
+}
+
+@media (min-width: 40rem) {
+  .acces-rapide {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Chiffres clés : trois repères, avec un filet épais au-dessus de chaque chiffre. */
+.chiffres {
+  display: grid;
+  gap: 2rem;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chiffre {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  padding-top: 1.25rem;
+  border-top: 3px solid var(--color-deep);
+}
+
+.chiffre__valeur {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  line-height: 1;
+  color: var(--color-deep);
+  font-variant-numeric: tabular-nums;
+}
+
+.chiffre__libelle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.chiffre__detail {
+  color: var(--color-ink-soft);
+}
+
+@media (min-width: 40rem) {
+  .chiffres {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Coordonnées sur l’accueil : une par ligne, liens en couleur de marque. */
+.contact-liste {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.125rem;
+}
+
+.contact-liste a {
+  color: var(--color-deep);
+  font-weight: 600;
+}
+
+/* Association : trois axes en cartes, numéros en police mono. */
+#actions {
+  scroll-margin-top: 7rem;
+}
+
+.axes {
+  display: grid;
+  gap: 1.25rem;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.axe {
+  padding: 1.75rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+}
+
+.axe__numero {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--color-brand-dark);
+}
+
+.axe h3 {
+  margin: 0.5rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--color-deep);
+}
+
+.axe > p {
+  margin: 0 0 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+.axe ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--color-ink);
+}
+
+.axe li + li {
+  margin-top: 0.4rem;
+}
+
+@media (min-width: 60rem) {
+  .axes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Vidéo d'une formation : cadre 16:9 qui suit la largeur de l'écran. Le lecteur ne démarre pas tout seul. */
+.video-formation {
+  margin: 2.5rem 0;
+}
+
+.container .video-formation > p {
+  font-size: 1rem;
+}
+
+.video-cadre {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--color-ink);
+}
+
+.video-cadre iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}

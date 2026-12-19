@@ -1,0 +1,25 @@
+# dépendances et builds
+node_modules/
+.next/
+out/
+coverage/
+
+# secrets : ne jamais committer les vraies clés
+.env*.local
+.env
+
+# Supabase CLI : fichiers temporaires générés par `supabase start` (contiennent les clés de la pile locale)
+supabase/.temp/
+supabase/.branches/
+
+# espace de travail des plans (journal, briefs)
+.superpowers/
+
+# captures et journaux du navigateur de test
+.playwright-mcp/
+
+# divers
+.DS_Store
+*.log
+*.tsbuildinfo
+.impeccable/
