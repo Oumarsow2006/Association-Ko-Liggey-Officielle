@@ -19,6 +19,9 @@ supabase/.branches/
 # captures et journaux du navigateur de test
 .playwright-mcp/
 
+# documents locaux
+docs/
+
 # divers
 .DS_Store
 *.log
