@@ -63,11 +63,9 @@ export default function ConfidentialitePage() {
         <section>
           <h2>Cookies et sessions</h2>
           <p>
-            Le site utilise des cookies techniques indispensables au fonctionnement des espaces protégés et des
-            invitations :
+            Le site utilise des cookies techniques pour assurer le fonctionnement de certaines fonctionnalités :
           </p>
           <ul>
-            <li>cookies de session pour l’authentification du bureau ;</li>
             <li>cookie temporaire portant le jeton d’une invitation d’adhésion, limité au chemin d’adhésion.</li>
           </ul>
           <p>
