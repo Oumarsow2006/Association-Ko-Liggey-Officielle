@@ -8,15 +8,34 @@ import { siteConfig } from '@/lib/site';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: siteConfig.name,
+  title: 'Association Ko Liggey',
+  applicationName: 'Association Ko Liggey',
   description: 'Association Ko Liggey : actualités et réalisations, formations et adhésion.',
+  openGraph: {
+    title: 'Association Ko Liggey',
+    siteName: 'Association Ko Liggey',
+    url: 'https://association-ko-liggey.vercel.app/',
+    type: 'website',
+  },
   icons: { icon: [{ url: '/logo-ko-liggey.jpg', type: 'image/jpeg' }] },
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Association Ko Liggey',
+  alternateName: 'Ko Liggey',
+  url: 'https://association-ko-liggey.vercel.app/',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="fr">
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+        />
         <a className="skip-link" href="#contenu">
           Aller au contenu
         </a>
