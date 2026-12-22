@@ -1,16 +1,84 @@
-import { EtatVide } from '@/components/EtatVide';
-
 export default function MentionsLegalesPage() {
   return (
     <div className="container">
       <h1>Mentions légales</h1>
-      <EtatVide>À FOURNIR, à partir des informations officielles de l’association :</EtatVide>
-      <ul>
-        <li>nom officiel et statut juridique ;</li>
-        <li>adresse du siège et coordonnées de contact ;</li>
-        <li>personne responsable de la publication ;</li>
-        <li>hébergeur du site (choisi au déploiement).</li>
-      </ul>
+      <article className="page-legale">
+        <section>
+          <h2>Éditeur du site</h2>
+          <dl>
+            <dt>Association</dt>
+            <dd>Ko Liggey</dd>
+            <dt>Siège social</dt>
+            <dd>Samia, El Mina, Nouakchott – Mauritanie</dd>
+            <dt>Courriel</dt>
+            <dd><a href="mailto:koliggey@gmail.com">koliggey@gmail.com</a></dd>
+            <dt>Téléphone</dt>
+            <dd><a href="tel:+22248551061">+222 48 55 10 61</a></dd>
+            <dt>Responsable de la publication</dt>
+            <dd>Oumar Sow</dd>
+          </dl>
+          <p>
+            Le statut juridique détaillé de l’association doit être inscrit ici dès validation officielle de son document
+            fondateur. Cette mention ne remplace pas l’information juridique figurant sur les documents officiels.
+          </p>
+        </section>
+
+        <section>
+          <h2>Direction de la publication</h2>
+          <p>
+            La publication de ce site est assurée par Oumar Sow, responsable de la publication désigné pour les contenus
+            de Ko Liggey.
+          </p>
+        </section>
+
+        <section>
+          <h2>Hébergement et infrastructure</h2>
+          <p>
+            Le site est hébergé par Vercel. Les données applicatives sont hébergées auprès de Supabase et les
+            vérifications anti-robots auprès de Cloudflare Turnstile. Les régions réelles de stockage doivent être
+            vérifiées dans les tableaux de bord des services concernés.
+          </p>
+        </section>
+
+        <section>
+          <h2>Propriété intellectuelle</h2>
+          <p>
+            Les textes, éléments graphiques, photographies et autres contenus du site, sauf mention contraire,
+            appartiennent à Ko Liggey ou sont utilisés avec l’autorisation de leurs titulaires. Toute reproduction,
+            diffusion ou exploitation non autorisée est interdite.
+          </p>
+          <p>
+            Le nom « Ko Liggey », le logo et la devise « Mon travail, ma dignité » appartiennent à l’association.
+          </p>
+        </section>
+
+        <section>
+          <h2>Responsabilité</h2>
+          <p>
+            Ko Liggey s’efforce de maintenir les informations exactes et à jour. Des erreurs, délais de mise à jour ou
+            interruptions temporaires peuvent toutefois intervenir. L’association ne saurait être tenue responsable
+            d’un dommage résultant de l’utilisation du site ou de la consultation d’informations incomplètes.
+          </p>
+          <p>
+            Les liens vers des sites ou réseaux sociaux tiers sont fournis pour information. Ko Liggey n’est pas
+            responsable du contenu ou du fonctionnement de ces services externes.
+          </p>
+        </section>
+
+        <section>
+          <h2>Données personnelles</h2>
+          <p>
+            Les demandes d’inscription et d’adhésion sont traitées conformément à la <a href="/confidentialite">politique de confidentialité</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>
+            Pour toute question concernant le site : <a href="mailto:koliggey@gmail.com">koliggey@gmail.com</a>.
+          </p>
+        </section>
+      </article>
     </div>
   );
 }

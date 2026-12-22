@@ -543,6 +543,60 @@ h3 {
   color: var(--color-ink-soft);
 }
 
+/* Pages juridiques : rubriques lisibles avec des paragraphes plus compacts que les textes vitrines. */
+.page-legale {
+  max-width: 48rem;
+}
+
+.page-legale section + section {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+}
+
+.page-legale section > p,
+.page-legale > p {
+  max-width: 48rem;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-ink);
+}
+
+.page-legale dl {
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr);
+  gap: 0.65rem 1.25rem;
+  margin: 0 0 1.5rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.page-legale dt {
+  font-weight: 700;
+  color: var(--color-ink-soft);
+}
+
+.page-legale dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.page-legale ul {
+  margin-block: 0.75rem 1.25rem;
+  padding-left: 1.25rem;
+  line-height: 1.75;
+}
+
+@media (max-width: 40rem) {
+  .page-legale dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-legale dd {
+    margin-bottom: 0.25rem;
+  }
+}
+
 /* Texte de présentation : sur téléphone, un peu plus petit, pour des lignes plus faciles à suivre. */
 @media (max-width: 40rem) {
   .container .texte-presentation {
