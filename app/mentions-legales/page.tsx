@@ -15,7 +15,7 @@ export default function MentionsLegalesPage() {
             <dt>Téléphone</dt>
             <dd><a href="tel:+22248551061">+222 48 55 10 61</a></dd>
             <dt>Responsable de la publication</dt>
-            <dd>Oumar Sow</dd>
+            <dd>Un membre du bureau de Ko Liggey</dd>
           </dl>
           <p>
             Le statut juridique détaillé de l’association doit être inscrit ici dès validation officielle de son document
@@ -26,8 +26,8 @@ export default function MentionsLegalesPage() {
         <section>
           <h2>Direction de la publication</h2>
           <p>
-            La publication de ce site est assurée par Oumar Sow, responsable de la publication désigné pour les contenus
-            de Ko Liggey.
+            La publication de ce site est assurée par un membre du bureau de Ko Liggey, responsable de la publication
+            désigné pour ses contenus.
           </p>
         </section>
 
