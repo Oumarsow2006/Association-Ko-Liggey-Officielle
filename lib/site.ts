@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: 'Ko Liggey',
   slogan: 'Mon travail, ma dignité',
-  /** Texte de présentation approuvé : affiché à l’identique sur l’accueil et sur la page « L’association ». */
+  /** Texte de présentation tiré du dossier institutionnel : affiché sur l’accueil et la page « L’association ». */
   presentation:
-    'Ko Liggey — “Mon travail, ma dignité” — est une association engagée pour la promotion du travail décent et de la dignité humaine. Son action vise à soutenir la formation et l’insertion professionnelle des jeunes et des femmes, à encourager l’entrepreneuriat et à contribuer à la solidarité sociale et au développement communautaire. À travers cet engagement, Ko Liggey veut faire du travail un moyen de développer ses compétences et de construire des perspectives d’avenir.',
+    'Fondée en 2018 à Nouakchott et titulaire d’un récépissé officiel d’enregistrement obtenu le 4 février 2026, l’association Ko Liggey (« Mon travail, ma dignité ») agit pour promouvoir le travail décent, la dignité humaine, la formation, l’insertion professionnelle, l’entrepreneuriat, la solidarité sociale et le développement communautaire. Sa mission est d’accompagner, de former et d’outiller les jeunes, les femmes, les personnes détenues et les communautés locales. En renforçant les compétences, l’autonomie économique et sociale et l’inclusion numérique, Ko Liggey souhaite permettre à chacun de contribuer au développement de sa communauté. Ses actions s’organisent autour de trois axes : l’éducation, la formation et le numérique ; l’insertion, l’autonomisation et l’inclusion ; l’action sociale et le développement communautaire.',
   /** Version courte pour le pied de page : phrase d’ouverture du texte approuvé, sans rien ajouter. */
   presentationCourte: 'Association engagée pour la promotion du travail décent et de la dignité humaine.',
 } as const;
